@@ -1,0 +1,267 @@
+.app.koboldworks-source-link form {
+	display: grid;
+	grid-template-columns: 64px 6em 1fr 2rem;
+	grid-auto-rows: min-content;
+	gap: 2px;
+}
+
+.app.koboldworks-source-link form .col-span-2 {
+	grid-column: span 2;
+}
+
+.app.koboldworks-source-link form .col-span-4 {
+	grid-column: span 4;
+}
+
+.app.koboldworks-source-link form .row-span-2 {
+	grid-row: span 2;
+}
+
+.app.koboldworks-source-link form input,
+.app.koboldworks-source-link form label,
+.app.koboldworks-source-link form .source-link-unlink {
+	align-self: center;
+}
+
+.app.koboldworks-source-link code {
+	font-weight: bold;
+	color: darkblue;
+}
+
+.app.koboldworks-source-link h3 {
+	font-weight: bold;
+	border-bottom: 2px solid maroon;
+	margin: 0;
+	padding: 0;
+}
+
+.app.koboldworks-source-link img {
+	width: 64px;
+	height: 64px;
+}
+
+.app.koboldworks-source-link .source-link-id,
+.app.koboldworks-source-link .source-link-uuid {
+	font-family: monospace;
+}
+
+.app.koboldworks-source-link .source-link-unlink {
+	font-size: 2em;
+	width: 24px;
+	cursor: pointer;
+}
+
+.app.koboldworks-source-link .source-link-unlink:hover {
+	text-shadow: 0 0 5px red;
+}
+
+.app.koboldworks-source-link .source-link-keys {
+	align-self: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+}
+
+.app.koboldworks-source-link .source-link-familiar {
+	display: flex;
+	flex-direction: column;
+	gap: 0.2rem;
+	margin-top: 0.35rem;
+}
+
+.app.koboldworks-source-link .source-link-familiar label {
+	align-items: center;
+	display: flex;
+	gap: 0.35rem;
+}
+
+.app.koboldworks-source-link .source-link-familiar .hint {
+	margin: 0;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config {
+	display: block;
+	flex: 0 0 auto;
+	margin: 0.75rem 0 0;
+	overflow: visible;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .form-header {
+	align-items: center;
+	display: flex;
+	gap: 0.35rem;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .form-group {
+	align-items: center;
+	display: flex;
+	flex: 0 0 auto;
+	margin: 0.25rem 0;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .form-group.source-actor {
+	min-height: 36px;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .form-fields {
+	align-items: center;
+	display: flex;
+	gap: 0.5rem;
+	min-width: 0;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .identity {
+	align-items: center;
+	display: flex;
+	flex: 1 1 auto;
+	gap: 0.4rem;
+	min-width: 0;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .portrait {
+	border: 1px solid rgba(0, 0, 0, 0.25);
+	flex: 0 0 32px;
+	height: 32px;
+	width: 32px;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .name {
+	display: flex;
+	flex-direction: column;
+	line-height: 1.2;
+	min-width: 0;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .source-name {
+	font-weight: bold;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .source-uuid {
+	font-family: monospace;
+	font-size: var(--font-size-12, 12px);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .source-link-dialog {
+	flex: 0 0 12rem;
+	margin-left: auto;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config .source-keys {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+}
+
+.pf1.sheet.item .tab[data-tab="advanced"] > .source-link-config code {
+	background: rgba(255, 255, 255, 0.35);
+	border: 1px solid rgba(0, 0, 0, 0.18);
+	border-radius: 2px;
+	font-family: monospace;
+	padding: 0 0.25rem;
+}
+
+.pf1.sheet.actor .tab.settings[data-tab="settings"] > .actor-source-link-config {
+	align-items: flex-start;
+	display: flex;
+	flex-flow: row wrap;
+	gap: 0.5rem;
+	margin-top: 0.75rem;
+}
+
+.pf1.sheet.actor .actor-source-link-config h2 {
+	flex: 1 0 100%;
+	margin-bottom: 0.25rem;
+}
+
+.pf1.sheet.actor .actor-source-link-config .link-info {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	gap: 0.25rem;
+	min-width: 0;
+}
+
+.pf1.sheet.actor .actor-source-link-config .identity {
+	align-items: center;
+	display: flex;
+	gap: 0.5rem;
+	min-width: 0;
+}
+
+.pf1.sheet.actor .actor-source-link-config .portrait {
+	border: 1px solid rgba(0, 0, 0, 0.25);
+	flex: 0 0 33px;
+	height: 33px;
+	width: 33px;
+}
+
+.pf1.sheet.actor .actor-source-link-config .name {
+	display: flex;
+	flex-direction: column;
+	line-height: 1.2;
+	min-width: 0;
+}
+
+.pf1.sheet.actor .actor-source-link-config .source-name {
+	font-weight: bold;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.pf1.sheet.actor .actor-source-link-config .source-uuid {
+	font-family: monospace;
+	font-size: var(--font-size-12, 12px);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.pf1.sheet.actor .actor-source-link-config .source-link-dialog {
+	flex: 0 0 12rem;
+}
+
+.pf1.sheet.actor .actor-source-link-config .source-keys {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+}
+
+.pf1.sheet.actor .actor-source-link-config .source-link-familiar-status {
+	align-items: center;
+	display: flex;
+	gap: 0.35rem;
+	margin: 0.2rem 0 0;
+}
+
+.pf1.sheet.actor .actor-source-link-config .hint {
+	flex: 1 0 100%;
+	margin: 0;
+	opacity: 0.85;
+}
+
+.pf1.sheet.actor .actor-source-link-config code {
+	background: rgba(255, 255, 255, 0.35);
+	border: 1px solid rgba(0, 0, 0, 0.18);
+	border-radius: 2px;
+	font-family: monospace;
+	padding: 0 0.25rem;
+}
+
+.pf1.sheet .koboldworks.familiar.master-enhanced {
+	background-color: rgba(0, 84, 255, 0.08);
+}
+
+.pf1.sheet .koboldworks.familiar.skill-rank.master-enhanced {
+	box-shadow: inset 0 0 0 1px rgba(0, 84, 255, 0.3);
+}
+
+#tooltip.pf1.source-breakdown h4.source-link-familiar {
+	grid-column: 1 / -1;
+}

@@ -1,0 +1,40 @@
+<div class="koboldworks source-link-config" data-source-scope="item">
+	<h3 class="form-header"><i class="fa-solid fa-link"></i> {{localize "PF1SourceLink.Title"}}</h3>
+
+	<div class="form-group source-actor">
+		<label>{{localize "PF1SourceLink.LinkedTo"}}</label>
+		<div class="form-fields">
+		{{#if isLinked}}
+		<div class="identity">
+			<img class="source-link portrait" src="{{sourceImg}}">
+			<div class="name">
+				<span class="source-link source-name">{{sourceName}}</span>
+				<span class="source-link source-uuid">{{sourceUuid}}</span>
+			</div>
+		</div>
+		{{else}}
+		<p class="info">{{localize "PF1SourceLink.UnlinkedHint"}}</p>
+		{{#if brokenSource}}
+		<p class="error">
+			<i class="fa-solid fa-triangle-exclamation"></i>
+			{{localize "PF1SourceLink.LinkBroken" uuid=sourceUuid id=sourceId}}
+		</p>
+		{{/if}}
+		{{/if}}
+		{{#if editable}}
+		<button type="button" class="source-link-dialog">{{localize "PF1SourceLink.ConfigureLink"}}</button>
+		{{/if}}
+		</div>
+	</div>
+
+	{{#if sourcePaths.length}}
+	<div class="form-group roll-data">
+		<label>{{localize "PF1SourceLink.RollData"}}</label>
+		<div class="form-fields source-keys">
+			{{#each sourcePaths}}
+			<code>@{{this}}</code>
+			{{/each}}
+		</div>
+	</div>
+	{{/if}}
+</div>

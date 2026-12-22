@@ -1,0 +1,46 @@
+{
+  "id": "pf1-source-link",
+  "title": "PF1 Source Link",
+  "description": "Source actor roll data, familiar rules and optional Aggregate links for Pathfinder 1e v12.",
+  "version": "0.5.0-alpha.3",
+  "esmodules": [
+    "source-link.mjs"
+  ],
+  "styles": [
+    "source-link.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "path": "lang/en.json"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf1",
+        "type": "system",
+        "compatibility": {
+          "minimum": "12.1",
+          "verified": "12.1",
+          "maximum": "12.999.999"
+        }
+      }
+    ]
+  },
+  "license": "LICENSE",
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ]
+    }
+  }
+}

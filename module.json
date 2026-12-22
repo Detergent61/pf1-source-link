@@ -1,0 +1,37 @@
+{
+	"id": "pf1-source-link",
+	"name": "pf1-source-link",
+	"title": "PF1 Source Link",
+	"description": "Provides item-scoped source actor roll data as @item._source and actor-wide source roll data as @_source.",
+	"version": "0.3.0",
+	"esmodules": ["source-link.mjs"],
+	"styles": ["source-link.css"],
+	"languages": [
+		{
+			"lang": "en",
+			"path": "lang/en.json"
+		}
+	],
+	"minimumCoreVersion": 10,
+	"compatibility": {
+		"minimum": 10,
+		"verified": 11
+	},
+	"system": ["pf1"],
+	"minimumSystemVersion": "0.82.2",
+	"relationships": {
+		"systems": [
+			{
+				"id": "pf1",
+				"compatibility": {
+					"minimum": "0.82.2"
+				}
+			}
+		]
+	},
+	"flags": {
+		"hotReload": {
+			"extensions": ["css", "hbs", "json"]
+		}
+	}
+}

@@ -1,0 +1,52 @@
+<section class="pf1-source-controls" data-source-scope="{{scope}}">
+  {{#unless picker}}
+    <h3 class="form-header"><i class="fa-solid fa-link"></i> {{localize "PF1SourceLink.Title"}}
+      {{#if host}}<span class="sl-mode">{{localize mode}}</span>{{/if}}
+    </h3>
+  {{/unless}}
+  <div class="form-group">
+    <label>{{localize "PF1SourceLink.SourceActor"}}</label>
+    <div class="form-fields">
+      {{#if picker}}
+        <select class="sl-actors" aria-label="{{localize 'PF1SourceLink.SelectActor'}}">
+          <option value="">{{localize "PF1SourceLink.NoSource"}}</option>
+          {{selectOptions choices selected=selected}}
+        </select>
+        <button class="sl-clear icon fa-solid fa-link-slash" type="button" data-tooltip="PF1SourceLink.Unlink"
+          aria-label="{{localize 'PF1SourceLink.Unlink'}}" {{#unless link}}disabled{{/unless}}></button>
+      {{else}}
+        {{#if sourceName}}
+        <div class="sl-identity" {{#if linked}}data-tooltip="PF1SourceLink.OpenSheet"{{/if}}>
+          {{#if img}}<img src="{{img}}" alt="">{{/if}}
+          <span>{{sourceName}}</span>
+        </div>
+        {{else}}<span class="hint">{{localize "PF1SourceLink.NoSource"}}</span>{{/if}}
+        {{#if editable}}<button type="button" class="sl-configure"><i class="fa-solid fa-gear"></i>{{localize "PF1SourceLink.ConfigureLink"}}</button>{{/if}}
+      {{/if}}
+    </div>
+  </div>
+  {{#if picker}}
+    {{#if link}}
+      <div class="sl-identity" {{#if linked}}data-tooltip="PF1SourceLink.OpenSheet"{{/if}}>
+        {{#if img}}<img src="{{img}}" alt="">{{/if}}
+        <div><strong>{{sourceName}}</strong><div class="sl-uuid">{{link.uuid}}</div></div>
+      </div>
+    {{/if}}
+    <p class="hint">{{{instructions}}} {{localize "PF1SourceLink.ExamplePrefix"}} <code>@{{path}}.attributes.hd.total</code> {{localize "PF1SourceLink.ExampleSuffix"}}</p>
+  {{else}}
+    <div class="form-group"><label>{{localize "PF1SourceLink.RollData"}}</label><div class="form-fields"><code>@{{path}}</code></div></div>
+  {{/if}}
+  {{#if paused}}
+    <p class="sl-warning"><i class="fa-solid fa-circle-pause"></i> {{localize "PF1SourceLink.AggregatePaused"}}</p>
+  {{else if broken}}
+    <p class="sl-warning">{{localize "PF1SourceLink.LinkBroken" uuid=link.uuid id=link.id}}</p>
+  {{/if}}
+  {{#if host}}
+    <div class="sl-rules">
+      <label class="checkbox"><input type="checkbox" class="sl-familiar" {{checked familiar}} {{#unless canFamiliar}}disabled{{/unless}}> {{localize "PF1SourceLink.AsFamiliar"}}</label>
+      <p class="hint">{{localize "PF1SourceLink.FamiliarHint"}}</p>
+      <label class="checkbox"><input type="checkbox" class="sl-aggregate" {{checked aggregate}} {{#unless canAggregate}}disabled{{/unless}}> {{localize "PF1SourceLink.AsAggregate"}}</label>
+      <p class="hint">{{#if canAggregate}}{{localize "PF1SourceLink.AggregateHint"}}{{else}}{{localize "PF1SourceLink.AggregateUnavailable"}}{{/if}}</p>
+    </div>
+  {{/if}}
+</section>

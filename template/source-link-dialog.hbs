@@ -1,0 +1,58 @@
+<form autocomplete="off" data-source-link="{{sourceUuid}}">
+	<h3 class="col-span-4">{{localize "PF1SourceLink.SourceActor"}}</h3>
+
+	<label for="actor" class="col-span-2">{{localize "PF1SourceLink.SelectActor"}}</label>
+	<select name="actor" class="source-link-select col-span-2">
+		{{selectOptions validActorChoices selected=sourceUuid}}
+	</select>
+
+	<img class="source-link-img row-span-2" src="{{sourceImg}}" title="{{localize "PF1SourceLink.OpenSheet"}}">
+	<label>{{localize "PF1SourceLink.Name"}}</label>
+	<input type="text" readonly class="source-link-name" data-dtype="String" value="{{sourceActor.name}}">
+	<span class="source-link-unlink row-span-2" title="{{localize "PF1SourceLink.Unlink"}}"><i class="fas fa-unlink"></i></span>
+
+	<label>{{localize "PF1SourceLink.Id"}}</label>
+	<input type="text" readonly class="source-link-id" data-dtype="String" value="{{sourceId}}">
+
+	<label>{{localize "PF1SourceLink.Uuid"}}</label>
+	<input type="text" readonly class="source-link-uuid col-span-2" data-dtype="String" value="{{sourceUuid}}">
+
+	{{#if brokenSource}}
+	<div class="col-span-4">
+		<p class="error">
+			<i class="fa-solid fa-triangle-exclamation"></i>
+			{{localize "PF1SourceLink.LinkBroken" uuid=sourceUuid id=sourceId}}
+		</p>
+	</div>
+	{{/if}}
+
+	<div class="col-span-4">
+		<p class="help-text">
+			<i class="fas fa-info-circle"></i>
+			{{{instructions}}}
+			{{#if examplePath}}
+			{{localize "PF1SourceLink.ExamplePrefix"}} <code>@{{examplePath}}</code> {{localize "PF1SourceLink.ExampleSuffix"}}
+			{{/if}}
+		</p>
+	</div>
+
+	{{#if sourcePaths.length}}
+	<label class="col-span-2">{{localize "PF1SourceLink.RollData"}}</label>
+	<div class="source-link-keys col-span-2">
+		{{#each sourcePaths}}
+		<code>@{{this}}</code>
+		{{/each}}
+	</div>
+	{{/if}}
+
+	{{#if showFamiliarOption}}
+	<h3 class="col-span-4">{{localize "PF1SourceLink.Configuration"}}</h3>
+	<div class="col-span-4 source-link-familiar">
+		<label>
+			<input id="source-link-familiar-{{target.id}}" type="checkbox" name="familiar" data-dtype="Boolean" {{checked isFamiliar}} {{#unless isLinked}}disabled{{/unless}}>
+			{{localize "PF1SourceLink.Familiar"}}
+		</label>
+		<p class="hint">{{localize "PF1SourceLink.FamiliarHint"}}</p>
+	</div>
+	{{/if}}
+</form>
