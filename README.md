@@ -1,5 +1,17 @@
 # PF1 Source Link
 
+## Project versions
+
+| System | Source | Version |
+| --- | --- | --- |
+| PF1 v11 | `pf1-v11/` | 0.4.4 |
+| PF1 v12 | `pf1-v12/` | 0.5.0-alpha.3 |
+
+The versioned distributions are in `dist/`. Pre-release versions are marked `alpha`.
+
+The repository root retains the older 0.3.0 source for reference; use the version-specific directories listed above.
+
+
 PF1 Source Link lets PF1 items and actors reference a source actor's roll data.
 
 ## Item-scoped source
