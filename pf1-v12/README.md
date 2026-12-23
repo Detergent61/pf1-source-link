@@ -1,6 +1,6 @@
 # PF1 Source Link 0.5.3
 
-For Foundry VTT 14.371 or later in v14 and Pathfinder 1e 12.1 or later in v12. Source Link works independently. It uses libWrapper when installed. Integration checks passed with PF1 Damage Suite 0.2.0-alpha.3 and 0.2.0-alpha.7. NAS is unnecessary.
+For Foundry VTT 14.371 or later in v14 and Pathfinder 1e 12.1 or later in v12. Source Link works independently. It uses libWrapper when installed. Integration checks passed with PF1 Damage Suite 0.2.3 and 0.2.7. NAS is unnecessary.
 
 ## Installation
 
