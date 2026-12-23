@@ -1,16 +1,57 @@
 # PF1 Source Link
 
-Link Pathfinder 1e actors and items to a source actor, including Familiar and Aggregate integrations.
+Link an actor to a source actor for the `@_source` roll-data namespace, or configure an item’s own source for `@item._source`. The two links can be used independently.
 
-## Project versions
+---
 
-| System | Source | Version |
-| --- | --- | --- |
-| PF1 v11 | [`pf1-v11/`](pf1-v11/) | 0.4.4 |
-| PF1 v12 | [`pf1-v12/`](pf1-v12/) | 0.5.0-alpha.3 |
+## Requirements
 
-The PF1 v12 version targets Foundry VTT v14. See each version's README and changelog for its features, compatibility and development details. Installable archives are available under `dist/` and on the repository's Releases page. Alpha versions are prereleases.
+- Pathfinder 1e 12.1 on Foundry VTT 14 for the current release.
+- PF1 AI is needed for live Aggregate links to AI actors. libWrapper is used when available.
 
-The PF1 AI project is maintained separately. Clone both repositories alongside one another for AI and Source Link integration tests; see the PF1 AI README for configuration.
+---
 
-PF1 Source Link retains its original MIT license and attribution; see `LICENSE`.
+## Actor and Item Sources
+
+Link an actor to a source actor for the `@_source` roll-data namespace, or configure an item’s own source for `@item._source`. The two links can be used independently.
+
+---
+
+## Familiars
+
+Familiar links apply the applicable master-derived hit points, base attack bonus, saves, and skill ranks while retaining the familiar’s own ability modifiers and class skills.
+
+---
+
+## Aggregates
+
+Links an AI to a host, supplying its applicable mental statistics, skills, languages, immunities, and synchronized features. Existing links are preserved when the AI is unavailable.
+
+---
+
+## Installation
+
+- **PF1 v12:** version 0.5.3, source in [`pf1-v12/`](pf1-v12/).
+- **PF1 v11:** version 0.4.4, source in `pf1-v11/`.
+
+Download the appropriate ZIP from the repository’s [Releases](../../releases) page. Shut down Foundry and extract it. Place the extracted module folder in `Data/modules`; if the archive contains files at its root, place those files inside a `Data/modules/pf1-source-link` folder. Confirm that `Data/modules/pf1-source-link/module.json` exists. Enable the module and its required dependencies in the world. Install only the distribution matching your PF1 and Foundry versions; both release lines use the same module ID.
+
+These repositories are private, so Foundry cannot use an unauthenticated GitHub release URL as an automatic installation or update manifest. Download the ZIP from GitHub when updating.
+
+---
+
+## Usage
+
+Use **Source Link** in an actor sheet’s Toggle Controls, or **Configure Source** on an item’s Advanced tab. Choose a source actor and, when appropriate, enable Familiar or Aggregate rules. See the [PF1 v12 guide](pf1-v12/README.md) for behavior and limitations.
+
+---
+
+## License
+
+See [LICENSE](LICENSE) for the MIT license.
+
+---
+
+## Credits
+
+Includes code and concepts credited in the [original documentation](docs/previous-readme.md); see [LICENSE](LICENSE) for the original copyright notice.

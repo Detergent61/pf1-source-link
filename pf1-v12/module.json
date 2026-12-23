@@ -2,7 +2,7 @@
   "id": "pf1-source-link",
   "title": "PF1 Source Link",
   "description": "Source actor roll data, familiar rules and optional Aggregate links for Pathfinder 1e v12.",
-  "version": "0.5.0-alpha.3",
+  "version": "0.5.3",
   "esmodules": [
     "source-link.mjs"
   ],
