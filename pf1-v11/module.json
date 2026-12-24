@@ -1,37 +1,57 @@
 {
-	"id": "pf1-source-link",
-	"title": "PF1 Source Link",
-	"description": "Provides item-scoped source actor roll data as @item._source and actor-wide source roll data as @_source.",
-	"version": "0.4.4",
-	"esmodules": ["source-link.mjs"],
-	"styles": ["source-link.css"],
-	"languages": [
-		{
-			"lang": "en",
-			"path": "lang/en.json"
-		}
-	],
-	"compatibility": {
-		"minimum": 13,
-		"verified": 13,
-		"maximum": 13
-	},
-	"relationships": {
-		"systems": [
-			{
-				"id": "pf1",
-				"type": "system",
-				"compatibility": {
-					"minimum": "11.11",
-					"verified": "11.11"
-				}
-			}
-		]
-	},
-	"license": "LICENSE",
-	"flags": {
-		"hotReload": {
-			"extensions": ["css", "hbs", "json"]
-		}
-	}
+  "id": "pf1-source-link",
+  "title": "PF1 Source Link",
+  "description": "Provides item-scoped source actor roll data as @item._source and actor-wide source roll data as @_source.",
+  "version": "0.4.4",
+  "esmodules": [
+    "source-link.mjs"
+  ],
+  "styles": [
+    "source-link.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "path": "lang/en.json"
+    }
+  ],
+  "compatibility": {
+    "minimum": 13,
+    "verified": 13,
+    "maximum": 13
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf1",
+        "type": "system",
+        "compatibility": {
+          "minimum": "11.11",
+          "verified": "11.11"
+        }
+      }
+    ]
+  },
+  "license": "LICENSE",
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ]
+    }
+  },
+  "authors": [
+    {
+      "name": "Detergent"
+    },
+    {
+      "name": "MKAh",
+      "url": "https://gitlab.com/mkahvi"
+    }
+  ],
+  "url": "https://github.com/Detergent61/pf1-source-link",
+  "manifest": "https://raw.githubusercontent.com/Detergent61/pf1-source-link/main/pf1-v11/module.json",
+  "download": "https://github.com/Detergent61/pf1-source-link/releases/download/v0.4.4/pf1-source-link-0.4.4-pf1-v11-foundry.zip"
 }
